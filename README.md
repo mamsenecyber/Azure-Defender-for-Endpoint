@@ -10,7 +10,6 @@ I created employee test accounts in Microsoft Entra ID and assigned permissions 
 
 
 
-
 🔐 Skills Practiced
 
 •	Cloud security and administration
