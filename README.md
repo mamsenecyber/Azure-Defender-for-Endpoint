@@ -81,12 +81,12 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 
 1. Identity and Access Management Lab: Applying Least Privilege Principles to Achieve Zero Trust
-   
-<img width="2752" height="691" alt="image" src="https://github.com/user-attachments/assets/3b1bff4e-2b1c-4324-b134-1afe07f12ca0" />
 
+   
 OBJECTIVE
 
 Develop a secure identity baseline in Microsoft Azure by setting up user accounts and configuring Role-Based Access Control(RBAC)
+
 
 Primary Focus
 
