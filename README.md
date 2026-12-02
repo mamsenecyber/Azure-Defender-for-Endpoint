@@ -57,6 +57,8 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 •	PowerShell – Incident log analysis.
 
+
+
 🔐 Skills & Concepts
 
 •	Cloud Security & IAM
@@ -77,8 +79,9 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 •	Incident Response
 
+
 1. Identity and Access Management Lab: Applying Least Privilege Principles to Achieve Zero Trust
-2. 
+   
 <img width="2752" height="691" alt="image" src="https://github.com/user-attachments/assets/3b1bff4e-2b1c-4324-b134-1afe07f12ca0" />
 
 OBJECTIVE
