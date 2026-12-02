@@ -6,6 +6,7 @@ This Azure lab gave me the opportunity to work with user accounts, access manage
 I created employee test accounts in Microsoft Entra ID and assigned permissions based on their roles. I deployed a Windows Server virtual machine and connected it to Microsoft Defender for Endpoint to monitor its activity. I then generated suspicious PowerShell activity to test threat detection, examined the alert triggered by Defender, and used Live Response to investigate the endpoint remotely. I also worked with KQL to review authentication logs and identify repeated failed sign-in attempts.
 
 
+
 🔐 Skills Practiced
 
 •	Cloud security and administration
