@@ -1,5 +1,6 @@
 # Azure-Defender-for-Endpoint
 Project Overview
+
 This Azure lab gave me the opportunity to work with user accounts, access management, endpoint protection, and security incident investigations.
 I created employee test accounts in Microsoft Entra ID and assigned permissions based on their roles. I deployed a Windows Server virtual machine and connected it to Microsoft Defender for Endpoint to monitor its activity. I then generated suspicious PowerShell activity to test threat detection, examined the alert triggered by Defender, and used Live Response to investigate the endpoint remotely. I also worked with KQL to review authentication logs and identify repeated failed sign-in attempts.
 
@@ -52,9 +53,11 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 <img width="2752" height="691" alt="image" src="https://github.com/user-attachments/assets/3b1bff4e-2b1c-4324-b134-1afe07f12ca0" />
 
 OBJECTIVE
+
 Develop a secure identity baseline in Microsoft Azure by setting up user accounts and configuring Role-Based Access Control(RBAC)
 
 Primary Focus
+
 Prevent unauthorized access and minimize potential security breaches by enforcing the Principle of Least Privilege (PoLP) and isolating permissions across cloud resources.
 
 1. Azure Entra ID: User Accounts
