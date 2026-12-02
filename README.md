@@ -1,51 +1,79 @@
 # Azure-Defender-for-Endpoint
+
 Project Overview
 
 This Azure lab gave me the opportunity to work with user accounts, access management, endpoint protection, and security incident investigations.
 I created employee test accounts in Microsoft Entra ID and assigned permissions based on their roles. I deployed a Windows Server virtual machine and connected it to Microsoft Defender for Endpoint to monitor its activity. I then generated suspicious PowerShell activity to test threat detection, examined the alert triggered by Defender, and used Live Response to investigate the endpoint remotely. I also worked with KQL to review authentication logs and identify repeated failed sign-in attempts.
 
-Skills Demonstrated
-Main skills covered: Cloud security, IAM, SIEM, EDR, log analysis, threat detection, incident investigation, and security monitoring.
 
 🔐 Skills Practiced
+
 •	Cloud security and administration
+
 •	Identity and Access Management (IAM)
+
 •	SIEM and EDR operations
+
 •	Security log analysis using KQL
+
 •	Threat detection and investigation
+
 •	Network security configuration
+
 •	Endpoint monitoring and isolation
+
 •	Incident response and Live Response
 
 
 WHAT I LEARNED
+
 This lab gave me the chance to put my cybersecurity knowledge into practice and learn more about how security investigations are carried out. I worked on creating user accounts, assigning permissions, setting up a Windows endpoint, and connecting it to Microsoft Defender for Endpoint. I also tested suspicious activities to see how alerts are generated and how they can be investigated. I found it especially interesting to examine process activity and use Live Response to get a closer look at what was happening on the device. In addition, I practiced using KQL to search for failed login attempts.
 Overall, I gained a better understanding of how SOC analysts detect and investigate potential threats. I learned that investigating an alert involves more than just reviewing the notification; it also means checking the affected device, understanding the activity behind the alert, and using security tools and logs to figure out what happened.
 
 🛠️ Technologies & Tools Used
+
 As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked with the following technologies and security tools
 
 •	Microsoft Azure – Cloud environment and resource management.
+
 •	Microsoft Entra ID – Identity and Access Management (IAM).
+
 •	Windows Server & Windows Admin Center – Server administration.
+
 •	Network Security Groups (NSGs) – Network security configuration.
+
 •	Microsoft Sentinel – SIEM and threat detection.
+
 •	Log Analytics Workspace – Security log collection and analysis.
+
 •	Azure Monitor & Storage Account – Monitoring and log storage.
+
 •	Kusto Query Language (KQL) – Log analysis and threat investigation.
+
 •	Microsoft Defender for Cloud – Cloud security monitoring.
+
 •	Microsoft Defender for Endpoint – EDR, device isolation, and Live Response.
+
 •	PowerShell – Incident log analysis.
 
 🔐 Skills & Concepts
+
 •	Cloud Security & IAM
+
 •	Role-Based Access Control (RBAC)
+
 •	Principle of Least Privilege (PoLP)
+
 •	Security Alert Investigation
+
 •	Threat Detection & Analysis
+
 •	Endpoint Monitoring & EDR
+
 •	Process Tree Analysis
+
 •	KQL & Log Analysis
+
 •	Incident Response
 
 1. Identity and Access Management Lab: Applying Least Privilege Principles to Achieve Zero Trust
