@@ -80,6 +80,8 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 •	Incident Response
 
 
+
+
 1. Identity and Access Management Lab: Applying Least Privilege Principles to Achieve Zero Trust
 
    
