@@ -138,3 +138,12 @@ The HR representative can observe data for auditing purposes but cannot modify c
 By restricting access scopes this way, the company significantly minimizes the attack surface, limits the blast radius of any potential credential compromise, and mitigates the risk of accidental insider errors.
 
 
+
+
+Azure Windows Server Deployment
+
+
+Effective threat detection requires a controlled target system capable of generating real-world telemetry.
+I created a Windows Server virtual machine in Microsoft Azure named Windowslabserver to act as the main target endpoint for this lab.
+I used this server to onboard Microsoft Defender for Endpoint, run attack simulations, monitor for security events, and practice incident investigation.
+
