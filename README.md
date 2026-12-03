@@ -159,6 +159,8 @@ Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role a
 
 
 
+
+
 Security Outcome: Reduced the attack surface, strengthened access control, minimized unauthorized changes, and protected critical infrastructure through role-based permissions and separation of duties.
 
 Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact
