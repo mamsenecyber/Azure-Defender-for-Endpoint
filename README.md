@@ -95,11 +95,18 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 
 
+ Azure Windows Server Deployment
+
+
+Effective threat detection requires a controlled target system capable of generating real-world telemetry.
+I created a Windows Server virtual machine in Microsoft Azure named Windowslabserver to act as the main target endpoint for this lab.
+I used this server to onboard Microsoft Defender for Endpoint, run attack simulations, monitor for security events, and practice incident investigation.
+
+<img width="611" height="339" alt="WINDLAB" src="https://github.com/user-attachments/assets/8963f3f1-7804-4eb7-850f-de6ede2ab1e9" />
 
 
 
-1. Identity and Access Management Lab: Applying Least Privilege Principles to Achieve Zero Trust
-
+1. Azure Infrastructure Deployment & Identity Governance(IAM)
    
 OBJECTIVE
 
@@ -115,27 +122,49 @@ Prevent unauthorized access and minimize potential security breaches by enforcin
 <img width="722" height="181" alt="users" src="https://github.com/user-attachments/assets/77c70913-6f8a-44dd-86bd-d03d5ca6432e" />
 
 
+Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
 
 
-2. Roles Assignment and justification
+2. Role-Base Access Control(RBAC) Implementation
+   <img width="1770" height="568" alt="RBAC" src="https://github.com/user-attachments/assets/7f68fb69-ab3c-44ec-ae88-675bddb4d90e" />
+
+Nasen:(IT / Development) — Global Administrator | Tenant / Directory
+       Granted full administrative control across Microsoft Entra ID and connected services to manage directory configurations, security policies, and identity governance.
+
+Lice (Security) — Security Reader | Subscription
+      Scoped permissions to audit configurations, triage security alerts, and monitor compliance in Microsoft Defender for Cloud without altering production workloads.
+
+Umar (HR) — Reader | Subscription
+   Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
+
+
+Security & Access Management
+
+Security & Resilience Controls
+
+Blast Radius Containment: Enforced least-privilege access to minimize the impact of compromised credentials.
+
+
+Separation of Duties: Separated administrative, security, and auditing responsibilities to protect production resources.
+
+
+Credential Redundancy: Maintained verified credential backups to support secure and reliable incident response.
+
+
+Principle of Least Privilege (PoLP)
+Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role assignments to ensure users receive only the permissions required for their responsibilities.
+
+<img width="1138" height="334" alt="Screenshot 2026-12-02 212305" src="https://github.com/user-attachments/assets/3c3e8d7a-789c-45f1-9501-ce12ad710169" />
+
+
+
+
+Security Outcome: Reduced the attack surface, strengthened access control, minimized unauthorized changes, and protected critical infrastructure through role-based permissions and separation of duties.
+
+Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact
+
+
    
-   Security Team Member (Lice)
-   Assigned Assigned Built-in Azure Role: Security Reader
-Justification: Lice audits compliance posture, investigates security alerts, and reviews system configurations to keep the app protected. The Security Reader role restricts her to inspecting security telemetry across the subscription without allowing changes to code or settings.
-HR Team Member (Umar)
-Assigned Built-in Azure Role: Reader
-Justification: Umar tracks resource inventory, organizational tags, and administrative logs for internal reporting. The Reader role gives him basic visibility into deployed resources while blocking any creation, edits, or deletions in the environment.
-
-
-
-
-3. Principle of Least Privilege (PoLP) Explanation
-
-This configuration strictly adheres to the principle of least privilege by ensuring each user is granted only the absolute minimum level of access necessary to successfully perform their specific job functions:
-
-The security professional can monitor vulnerabilities and logs without having destructive modify/delete permissions over the running infrastructure.
-The HR representative can observe data for auditing purposes but cannot modify code or configurations.
-By restricting access scopes this way, the company significantly minimizes the attack surface, limits the blast radius of any potential credential compromise, and mitigates the risk of accidental insider errors.
 
 
 
@@ -146,12 +175,6 @@ By restricting access scopes this way, the company significantly minimizes the a
 
 
 
+1 
 
-
-Azure Windows Server Deployment
-
-
-Effective threat detection requires a controlled target system capable of generating real-world telemetry.
-I created a Windows Server virtual machine in Microsoft Azure named Windowslabserver to act as the main target endpoint for this lab.
-I used this server to onboard Microsoft Defender for Endpoint, run attack simulations, monitor for security events, and practice incident investigation.
 
