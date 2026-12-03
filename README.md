@@ -95,6 +95,10 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 
 
+
+
+
+
  Azure Windows Server Deployment
 
 
