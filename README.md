@@ -9,9 +9,7 @@ I created employee test accounts in Microsoft Entra ID and assigned permissions 
 
 
 
-
-
-WHAT I LEARNED
+***WHAT I LEARNED
 
 This lab gave me the chance to put my cybersecurity knowledge into practice and learn more about how security investigations are carried out. I worked on creating user accounts, assigning permissions, setting up a Windows endpoint, and connecting it to Microsoft Defender for Endpoint. I also tested suspicious activities to see how alerts are generated and how they can be investigated. I found it especially interesting to examine process activity and use Live Response to get a closer look at what was happening on the device. In addition, I practiced using KQL to search for failed login attempts.
 
