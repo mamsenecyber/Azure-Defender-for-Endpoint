@@ -10,34 +10,10 @@ I created employee test accounts in Microsoft Entra ID and assigned permissions 
 
 
 
-🔐 Skills Practiced
-
-•	Cloud security and administration
-
-•	Identity and Access Management (IAM)
-
-•	SIEM and EDR operations
-
-•	Security log analysis using KQL
-
-•	Threat detection and investigation
-
-•	Network security configuration
-
-•	Endpoint monitoring and isolation
-
-•	Incident response and Live Response
-
-
-
-
 
 WHAT I LEARNED
 
 This lab gave me the chance to put my cybersecurity knowledge into practice and learn more about how security investigations are carried out. I worked on creating user accounts, assigning permissions, setting up a Windows endpoint, and connecting it to Microsoft Defender for Endpoint. I also tested suspicious activities to see how alerts are generated and how they can be investigated. I found it especially interesting to examine process activity and use Live Response to get a closer look at what was happening on the device. In addition, I practiced using KQL to search for failed login attempts.
-Overall, I gained a better understanding of how SOC analysts detect and investigate potential threats. I learned that investigating an alert involves more than just reviewing the notification; it also means checking the affected device, understanding the activity behind the alert, and using security tools and logs to figure out what happened.
-
-
 
 
 
@@ -66,34 +42,6 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 •	Microsoft Defender for Endpoint – EDR, device isolation, and Live Response.
 
 •	PowerShell – Incident log analysis.
-
-
-
-
-
-
-
-🔐 Skills & Concepts
-
-•	Cloud Security & IAM
-
-•	Role-Based Access Control (RBAC)
-
-•	Principle of Least Privilege (PoLP)
-
-•	Security Alert Investigation
-
-•	Threat Detection & Analysis
-
-•	Endpoint Monitoring & EDR
-
-•	Process Tree Analysis
-
-•	KQL & Log Analysis
-
-•	Incident Response
-
-
 
 
 
@@ -142,9 +90,9 @@ Umar (HR) — Reader | Subscription
    Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
 
 
-Security & Access Management
+ Security & Access Management
 
-Security & Resilience Controls
+ Security & Resilience Controls
 
 Blast Radius Containment: Enforced least-privilege access to minimize the impact of compromised credentials.
 
