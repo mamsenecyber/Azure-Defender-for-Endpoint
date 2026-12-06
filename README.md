@@ -91,9 +91,9 @@ Umar (HR) — Reader | Subscription
    Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
 
 
- Security & Access Management
+ ***** Security & Access Management
 
- Security & Resilience Controls
+ *** Security & Resilience Controls
 
 Blast Radius Containment: Enforced least-privilege access to minimize the impact of compromised credentials.
 
