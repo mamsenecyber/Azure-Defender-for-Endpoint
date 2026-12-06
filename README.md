@@ -104,6 +104,7 @@ Credential Redundancy: Maintained verified credential backups to support secure 
 Principle of Least Privilege (PoLP)
 Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role assignments to ensure users receive only the permissions required for their responsibilities.
 
+
  <img width="1770" height="568" alt="RBAC" src="https://github.com/user-attachments/assets/7f68fb69-ab3c-44ec-ae88-675bddb4d90e" />
 
 
@@ -113,6 +114,8 @@ Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role a
  
 
 <img width="1138" height="334" alt="Screenshot 2026-12-02 212305" src="https://github.com/user-attachments/assets/3c3e8d7a-789c-45f1-9501-ce12ad710169" />
+
+
 
 
 
