@@ -78,9 +78,6 @@ Prevent unauthorized access and minimize potential security breaches by enforcin
 Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
 
 
-
-
-
 2. Role-Base Access Control(RBAC) Implementation
 
 Creating the user accounts was only the first step, as giving everyone unrestricted access puts the entire environment at risk. To prevent this, I applied the Principle of Least Privilege (PoLP) and configured Microsoft Entra ID roles across the tenant and subscription levels so each team only has the exact access they need, as shown below:
@@ -115,7 +112,6 @@ Umar (HR) — Reader | Subscription
 ***  Separation of Duties: Separated administrative, security, and auditing responsibilities to protect production resources.
 
 
-***  Credential Redundancy: Maintained verified credential backups to support secure and reliable incident response.
 
 
 Principle of Least Privilege (PoLP)
