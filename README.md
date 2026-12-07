@@ -109,41 +109,19 @@ Umar (HR) — Reader | Subscription
 
  *** Security & Resilience Controls
 
-** Blast Radius Containment: Enforced least-privilege access to minimize the impact of compromised credentials.
+***  Blast Radius Containment: Enforced least-privilege access to minimize the impact of compromised credentials.
 
 
-** Separation of Duties: Separated administrative, security, and auditing responsibilities to protect production resources.
+***  Separation of Duties: Separated administrative, security, and auditing responsibilities to protect production resources.
 
 
-** Credential Redundancy: Maintained verified credential backups to support secure and reliable incident response.
+***  Credential Redundancy: Maintained verified credential backups to support secure and reliable incident response.
 
 
 Principle of Least Privilege (PoLP)
 Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role assignments to ensure users receive only the permissions required for their responsibilities.
 
-
-
-
-
-
-
- 
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Security Outcome: Reduced the attack surface, strengthened access control, minimized unauthorized changes, and protected critical infrastructure through role-based permissions and separation of duties.
+*** Security Outcome: Reduced the attack surface, strengthened access control, minimized unauthorized changes, and protected critical infrastructure through role-based permissions and separation of duties.
 
 Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact
 
