@@ -87,10 +87,10 @@ Creating the user accounts was only the first step, as giving everyone unrestric
 Nasen:(IT / Development) — Global Administrator | Tenant / Directory
        Granted full administrative control across Microsoft Entra ID and connected services to manage directory configurations, security policies, and identity governance.
 
-Lice (Security) — Security Reader | Subscription
+Lice:(Security) — Security Reader | Subscription
       Scoped permissions to audit configurations, triage security alerts, and monitor compliance in Microsoft Defender for Cloud without altering production workloads.
 
-Umar (HR) — Reader | Subscription
+Umar:(HR) — Reader | Subscription
    Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
 
 
@@ -114,12 +114,11 @@ Umar (HR) — Reader | Subscription
 
 
 
-Principle of Least Privilege (PoLP)
-Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role assignments to ensure users receive only the permissions required for their responsibilities.
+Principle of Least Privilege (PoLP) Implemented Azure Role-Based Access Control (RBAC) and Microsoft Entra ID role assignments to ensure users receive only the permissions required for their responsibilities.
 
 *** Security Outcome: Reduced the attack surface, strengthened access control, minimized unauthorized changes, and protected critical infrastructure through role-based permissions and separation of duties.
 
-Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact
+Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact.
 
 
    
