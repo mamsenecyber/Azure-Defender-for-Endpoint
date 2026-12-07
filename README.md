@@ -75,7 +75,7 @@ Prevent unauthorized access and minimize potential security breaches by enforcin
 
 
 
-Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
+*** Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
 
 
 2. Role-Base Access Control(RBAC) Implementation
