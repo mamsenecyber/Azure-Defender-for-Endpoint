@@ -72,6 +72,9 @@ Prevent unauthorized access and minimize potential security breaches by enforcin
 <img width="722" height="181" alt="users" src="https://github.com/user-attachments/assets/77c70913-6f8a-44dd-86bd-d03d5ca6432e" />
 
 
+
+
+
 Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
 
 
@@ -80,7 +83,7 @@ Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency admi
 
 2. Role-Base Access Control(RBAC) Implementation
 
-   Creating the user accounts is only the first step, as giving everyone unrestricted access puts the entire environment at risk. To prevent this, I applied the Principle of Least Privilege (PoLP) and configured Microsoft Entra ID roles across the tenant and subscription levels so each team only has the exact access they need, as shown below:
+Creating the user accounts was only the first step, as giving everyone unrestricted access puts the entire environment at risk. To prevent this, I applied the Principle of Least Privilege (PoLP) and configured Microsoft Entra ID roles across the tenant and subscription levels so each team only has the exact access they need, as shown below:
 
   
 
