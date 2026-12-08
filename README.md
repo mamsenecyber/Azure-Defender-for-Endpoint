@@ -150,7 +150,11 @@ The pipeline captures local telemetry from a Home Lab Windows VM and routes it t
 
 Azure Storage Account: Provides cost-effective, long-term log retention and backup.
 
+<img width="975" height="394" alt="STORAGE" src="https://github.com/user-attachments/assets/b0ccd314-5352-47b6-ba80-29216f58296b" />
+
 Log Analytics Workspace: Serves as the central ingestion engine where incoming event data is aggregated, indexed, and prepared for analysis.
+
+
 Microsoft Sentinel: Acts as the cloud-native SIEM/SOAR layer on top of the workspace to detect anomalies, run analytics, and trigger automated incident responses.
 Key Takeaways
 Setting up this environment gave me practical experience in SIEM engineering and hybrid cloud log ingestion. Connecting an on-premises Windows host to Azure demonstrated how raw endpoint events are collected, indexed, and turned into actionable security monitoring.
