@@ -45,7 +45,7 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 
 
- Microsoft Azure Windows Server Deployment
+1. Microsoft Azure Windows Server Deployment
 
 
 Effective threat detection requires a controlled target system capable of generating real-world telemetry.
@@ -56,7 +56,7 @@ I used this server to onboard Microsoft Defender for Endpoint, run attack simula
 
 
 
-1. Azure Infrastructure Deployment & Identity Governance(IAM)
+2. Azure Infrastructure Deployment & Identity Governance(IAM)
    
 OBJECTIVE
 
@@ -78,7 +78,7 @@ Prevent unauthorized access and minimize potential security breaches by enforcin
 *** Break-Glass Emergency Access: Provisioned a dedicated, cloud-only emergency administrator account to guarantee tenant recovery during identity provider outages or accidental admin lockouts.
 
 
-2. Role-Base Access Control(RBAC) Implementation
+3. Role-Base Access Control(RBAC) Implementation
 
 Creating the user accounts was only the first step, as giving everyone unrestricted access puts the entire environment at risk. To prevent this, I applied the Principle of Least Privilege (PoLP) and configured Microsoft Entra ID roles across the tenant and subscription levels so each team only has the exact access they need, as shown below:
 
@@ -118,7 +118,7 @@ Note: Global Administrator privileges are reserved for authorized administrators
 
 
 
-	*** Network Security Groups (NSGs) – Network security configuration.
+4.  Network Security Groups (NSGs) – Network security configuration.
 
    In Microsoft Azure, a Network Security Group (NSG) acts as a virtual firewall that controls inbound and outbound traffic for cloud resources.Because leaving application and management ports exposed to unauthorized traffic is one of the fastest ways to compromise a cloud environment, I built a dedicated resource group called workshoplab1 and configured windowslabserver-nsg to enforce strict inbound access controls.
 
@@ -135,6 +135,25 @@ Controlling Rule Priority & Default-Deny: Since Azure processes rules from lowes
 <img width="1882" height="787" alt="NSG 2" src="https://github.com/user-attachments/assets/256e1f6d-b20f-4161-939f-bcfedd26b53c" />
 
    
+
+5.Cloud Security Monitoring: Windows Home Lab to Microsoft Sentinel
+
+
+In this hands-on lab, I built an end-to-end cloud security monitoring pipeline in Microsoft Azure that streams Windows security event logs from a local home lab virtual machine into the cloud for centralized analysis and threat detection.
+
+
+*** Architecture Overview
+
+
+The pipeline captures local telemetry from a Home Lab Windows VM and routes it through three core Azure services:
+
+
+Azure Storage Account: Provides cost-effective, long-term log retention and backup.
+
+Log Analytics Workspace: Serves as the central ingestion engine where incoming event data is aggregated, indexed, and prepared for analysis.
+Microsoft Sentinel: Acts as the cloud-native SIEM/SOAR layer on top of the workspace to detect anomalies, run analytics, and trigger automated incident responses.
+Key Takeaways
+Setting up this environment gave me practical experience in SIEM engineering and hybrid cloud log ingestion. Connecting an on-premises Windows host to Azure demonstrated how raw endpoint events are collected, indexed, and turned into actionable security monitoring.
 
 
 
