@@ -45,7 +45,7 @@ As part of this hands-on Microsoft Azure and Defender for Cloud lab, I worked wi
 
 
 
- Azure Windows Server Deployment
+ Microsoft Azure Windows Server Deployment
 
 
 Effective threat detection requires a controlled target system capable of generating real-world telemetry.
@@ -116,6 +116,23 @@ Umar:(HR) — Reader | Subscription
 
 Note: Global Administrator privileges are reserved for authorized administrators and should be used only when necessary due to their tenant-wide impact.
 
+
+
+	*** Network Security Groups (NSGs) – Network security configuration.
+
+   In Microsoft Azure, a Network Security Group (NSG) acts as a virtual firewall that controls inbound and outbound traffic for cloud resources.Because leaving application and management ports exposed to unauthorized traffic is one of the fastest ways to compromise a cloud environment, I built a dedicated resource group called workshoplab1 and configured windowslabserver-nsg to enforce strict inbound access controls.
+
+ 
+*** Key Takeaways & Implementation
+
+Blocking Unauthorized Application Traffic: Created a custom inbound deny rule at priority 100 to block traffic on port 8080 from a specific source IP address (40.87.160.0).
+
+
+Scoped Management & Defender Access: Verified that automated management rules for Microsoft Defender (port 6516) at priorities 4095 and 4096 are strictly scoped to approved source and internal destination IPs.
+
+Controlling Rule Priority & Default-Deny: Since Azure processes rules from lowest number to highest, placing the custom block rule at priority 100 ensures it triggers before broader rules, while the default DenyAllInbound rule (65500) drops all remaining unapproved public traffic.
+
+<img width="1882" height="787" alt="NSG 2" src="https://github.com/user-attachments/assets/256e1f6d-b20f-4161-939f-bcfedd26b53c" />
 
    
 
