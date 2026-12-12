@@ -1,6 +1,6 @@
 # Azure-Defender-for-Endpoint
 
-Project Overview
+***Project Overview
 
 This Azure lab gave me the opportunity to work with user accounts, access management, endpoint protection, and security incident investigations.
 I created employee test accounts in Microsoft Entra ID and assigned permissions based on their roles. I deployed a Windows Server virtual machine and connected it to Microsoft Defender for Endpoint to monitor its activity. I then generated suspicious PowerShell activity to test threat detection, examined the alert triggered by Defender, and used Live Response to investigate the endpoint remotely. I also worked with KQL to review authentication logs and identify repeated failed sign-in attempts.
@@ -52,18 +52,19 @@ Effective threat detection requires a controlled target system capable of genera
 I created a Windows Server virtual machine in Microsoft Azure named Windowslabserver to act as the main target endpoint for this lab.
 I used this server to onboard Microsoft Defender for Endpoint, run attack simulations, monitor for security events, and practice incident investigation.
 
+
 <img width="611" height="339" alt="WINDLAB" src="https://github.com/user-attachments/assets/8963f3f1-7804-4eb7-850f-de6ede2ab1e9" />
 
 
 
 2. Azure Infrastructure Deployment & Identity Governance(IAM)
    
-OBJECTIVE
+** OBJECTIVE
 
 Develop a secure identity baseline in Microsoft Azure by setting up user accounts and configuring Role-Based Access Control(RBAC)
 
 
-Primary Focus
+** Primary Focus
 
 Prevent unauthorized access and minimize potential security breaches by enforcing the Principle of Least Privilege (PoLP) and isolating permissions across cloud resources.
 
@@ -85,13 +86,13 @@ Creating the user accounts was only the first step, as giving everyone unrestric
   
 
 Nasen:(IT / Development) — Global Administrator | Tenant / Directory
-       Granted full administrative control across Microsoft Entra ID and connected services to manage directory configurations, security policies, and identity governance.
+      Granted full administrative control across Microsoft Entra ID and connected services to manage directory configurations, security policies, and identity governance.
 
 Lice:(Security) — Security Reader | Subscription
       Scoped permissions to audit configurations, triage security alerts, and monitor compliance in Microsoft Defender for Cloud without altering production workloads.
 
 Umar:(HR) — Reader | Subscription
-   Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
+      Enforced read-only visibility into resource inventories and service availability with zero write, create, or delete permissions.
 
 
  <img width="1770" height="568" alt="RBAC" src="https://github.com/user-attachments/assets/7f68fb69-ab3c-44ec-ae88-675bddb4d90e" />
@@ -120,7 +121,7 @@ Note: Global Administrator privileges are reserved for authorized administrators
 
 4.  Network Security Groups (NSGs) – Network security configuration.
 
-   In Microsoft Azure, a Network Security Group (NSG) acts as a virtual firewall that controls inbound and outbound traffic for cloud resources.Because leaving application and management ports exposed to unauthorized traffic is one of the fastest ways to compromise a cloud environment, I built a dedicated resource group called workshoplab1 and configured windowslabserver-nsg to enforce strict inbound access controls.
+   In Microsoft Azure, a Network Security Group (NSG) acts as a virtual firewall that controls inbound and outbound traffic for cloud resources. Because leaving application and management ports exposed to unauthorized traffic is one of the fastest ways to compromise a cloud environment, I built a dedicated resource group called workshoplab1 and configured Windowslabserver-nsg to enforce strict inbound access controls.
 
  
 *** Key Takeaways & Implementation
@@ -136,7 +137,7 @@ Controlling Rule Priority & Default-Deny: Since Azure processes rules from lowes
 
    
 
-5.Cloud Security Monitoring: Windows Home Lab to Microsoft Sentinel
+5. Cloud Security Monitoring: Windows Home Lab to Microsoft Sentinel
 
 
 In this hands-on lab, I built an end-to-end cloud security monitoring pipeline in Microsoft Azure that streams Windows security event logs from a local home lab virtual machine into the cloud for centralized analysis and threat detection.
@@ -156,7 +157,9 @@ Log Analytics Workspace: Serves as the central ingestion engine where incoming e
 
 
 Microsoft Sentinel: Acts as the cloud-native SIEM/SOAR layer on top of the workspace to detect anomalies, run analytics, and trigger automated incident responses.
+
 Key Takeaways
+
 Setting up this environment gave me practical experience in SIEM engineering and hybrid cloud log ingestion. Connecting an on-premises Windows host to Azure demonstrated how raw endpoint events are collected, indexed, and turned into actionable security monitoring.
 
 
