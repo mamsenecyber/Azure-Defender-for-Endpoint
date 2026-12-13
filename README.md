@@ -157,8 +157,8 @@ Log Analytics Workspace:
 
 Effective threat hunting starts with a single source of truth. In this lab, I deployed an Azure Log Analytics Workspace inside workshoplab1 to serve as the central ingestion engine—where incoming event data is aggregated, indexed, and prepared for analysis.
 
+<img width="1293" height="372" alt="image (5)" src="https://github.com/user-attachments/assets/36cecb28-d7e2-4119-b5ae-19b8b489249f" />
 
-<img width="1508" height="786" alt="log A" src="https://github.com/user-attachments/assets/72901106-2ef4-44e5-a7c5-cc4774e63ac1" />
 
 
 Microsoft Sentinel: Acts as the cloud-native SIEM/SOAR layer on top of the workspace to detect anomalies, run analytics, and trigger automated incident responses.
