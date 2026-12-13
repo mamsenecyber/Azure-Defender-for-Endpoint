@@ -166,7 +166,7 @@ Effective threat hunting starts with a single source of truth. In this lab, I de
 
 
 
-Microsoft Sentinel: Acts as the cloud-native SIEM/SOAR layer on top of the workspace to detect anomalies, run analytics, and trigger automated incident responses.
+Microsoft Sentinel: 
 
 Key Takeaways
 
