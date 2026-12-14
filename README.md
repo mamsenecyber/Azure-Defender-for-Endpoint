@@ -165,7 +165,31 @@ Effective threat hunting starts with a single source of truth. In this lab, I de
 <img width="1355" height="547" alt="monitor Log" src="https://github.com/user-attachments/assets/f185e101-9bda-4319-bcab-e6dabe9d5735" />
 
 
-Microsoft Sentinel – SIEM and threat detection.
+Microsoft Sentinel – 
+
+
+Layered directly on top of an Azure Log Analytics Workspace, Microsoft Sentinel serves as the SIEM and SOAR core for this lab—turning raw endpoint telemetry into automated threat detection and rapid incident response.
+
+<img width="1562" height="680" alt="Screenshot 2026-11-30 033737" src="https://github.com/user-attachments/assets/b1de4e14-cecc-4ada-9941-698dd9be9442" />
+
+
+***Deploying the Windows Security Events Solution
+
+To establish host visibility, I deployed the Windows Security Events solution from the Content Hub, configuring the Azure Monitor Agent (AMA) connector to stream security logs into the workspace and staging 75 pre-built detection assets (including 22 analytics rule 
+
+templates) for active monitoring.
+
+
+<img width="1513" height="830" alt="SEC EV" src="https://github.com/user-attachments/assets/55a87420-7cc3-4874-9487-cf890557a4d6" />
+
+ 
+
+Architecture & Detection Highlights
+Centralized Telemetry: Ingested and structured Windows security logs in Log Analytics for high-speed KQL querying.
+
+
+Threat Detection: Configured scheduled analytics rules mapped to the MITRE ATT&CK framework to surface anomalies like RDP Nesting and Security Event log cleared.
+Automated Response (SOAR): Built automation rules and Azure Logic Apps playbooks to enrich incidents and accelerate containment.
 
 
 
