@@ -236,14 +236,22 @@ NTANetAnalytics
 
 
 
+
+
+
+
 1. RDP Brute-Force / Failed Logon Spike
+
 
    
 Detects repeated failed logon attempts (Event ID 4625) targeting a VM over a short window, signaling potential password spraying or brute-force activity.
 
+
 Data Table: SecurityEvent
 
 MITRE ATT&CK: Credential Access (T1110 - Brute Force)
+
+
 
 kql
 
