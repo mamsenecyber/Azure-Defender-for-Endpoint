@@ -185,29 +185,47 @@ templates) for active monitoring.
  
 
 Architecture & Detection Highlights
+
 Centralized Telemetry: Ingested and structured Windows security logs in Log Analytics for high-speed KQL querying.
 
 
 Threat Detection: Configured scheduled analytics rules mapped to the MITRE ATT&CK framework to surface anomalies like RDP Nesting and Security Event log cleared.
-Automated Response (SOAR): Built automation rules and Azure Logic Apps playbooks to enrich incidents and accelerate containment.
+
+*** Suspicious Inbound Traffic on High-Risk Ports
+
+ 
+Uses Network Watcher Traffic Analytics to spot denied or allowed inbound connections hitting commonly abused management ports (RDP 3389, SSH 22) from external IPs.
+Data Table: NTANetAnalytics
+MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
+kql
+NTANetAnalytics
+| where TimeGenerated > ago(1h)
+| where SubType == "FlowLog"
+| where FlowDirection == "I" // Inbound traffic
+| where DestPort in (22, 3389, 5985, 5986)
+| summarize FlowCount = sum(AllowedInFlows + DeniedInFlows), Allowed = sum(AllowedInFlows), Denied = sum(DeniedInFlows) by SrcIp, DestIp, DestPort, FlowStatus
+| where FlowCount > 10
+| order by FlowCount desc
 
 
 
-
-<img width="1565" height="814" alt="sentinel" src="https://github.com/user-attachments/assets/dc571629-5295-4ab9-a8c5-2041d04f8c64" />
-
-
-Architecture & Detection Highlights
-
-End-to-End Telemetry Pipelines: Integrated multi-source security logs into a centralized workspace, structuring data for high-speed querying and correlation.
+<img width="1309" height="685" alt="query" src="https://github.com/user-attachments/assets/14ba0b5c-9e6f-4238-8b21-c50af963c9f8" />
 
 
 
+1. RDP Brute-Force / Failed Logon Spike
+Detects repeated failed logon attempts (Event ID 4625) targeting a VM over a short window, signaling potential password spraying or brute-force activity.
+Data Table: SecurityEvent
+MITRE ATT&CK: Credential Access (T1110 - Brute Force)
+kql
+SecurityEvent
+| where TimeGenerated > ago(1h)
+| where EventID == 4625
+| where LogonType in (3, 10) // Network or RemoteInteractive (RDP)
+| summarize FailedAttempts = count(), TargetAccounts = make_set(TargetUserName) by IpAddress, Computer, bin(TimeGenerated, 15m)
+| where FailedAttempts >= 5
+| project TimeGenerated, Computer, IpAddress, FailedAttempts, TargetAccounts
 
-Custom Threat Detection: Authored scheduled KQL analytics rules to surface anomalies, detect behavioral patterns, and map threats directly to the MITRE ATT&CK framework.
-
-
-High-Context Incident Triage: Consolidated fragmented alerts into prioritized incidents, streamlining root-cause analysis and attacker path visualization.
 
 
 
