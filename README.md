@@ -191,16 +191,21 @@ Centralized Telemetry: Ingested and structured Windows security logs in Log Anal
 
 Threat Detection: Configured scheduled analytics rules mapped to the MITRE ATT&CK framework to surface anomalies like RDP Nesting and Security Event log cleared.
 
+
 *** Suspicious Inbound Traffic on High-Risk Ports
 
  
 Uses Network Watcher Traffic Analytics to spot denied or allowed inbound connections hitting commonly abused management ports (RDP 3389, SSH 22) from external IPs.
+
 Data Table: NTANetAnalytics
+
 MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
 
 
 kql
+
 NTANetAnalytics
+
 | where TimeGenerated > ago(1h)
 
 | where SubType == "FlowLog"
@@ -218,6 +223,7 @@ NTANetAnalytics
 
 
 <img width="1309" height="685" alt="query" src="https://github.com/user-attachments/assets/14ba0b5c-9e6f-4238-8b21-c50af963c9f8" />
+
 
 
 
