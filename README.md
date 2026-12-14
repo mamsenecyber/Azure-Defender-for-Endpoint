@@ -146,6 +146,8 @@ In this hands-on lab, I built an end-to-end cloud security monitoring pipeline i
 *** Architecture Overview
 
 
+
+
 The pipeline captures local telemetry from a Home Lab Windows VM and routes it through three core Azure services:
 
 
@@ -163,10 +165,32 @@ Effective threat hunting starts with a single source of truth. In this lab, I de
 <img width="1355" height="547" alt="monitor Log" src="https://github.com/user-attachments/assets/f185e101-9bda-4319-bcab-e6dabe9d5735" />
 
 
+Microsoft Sentinel – SIEM and threat detection.
 
 
 
-Microsoft Sentinel: 
+
+<img width="1565" height="814" alt="sentinel" src="https://github.com/user-attachments/assets/dc571629-5295-4ab9-a8c5-2041d04f8c64" />
+
+
+Architecture & Detection Highlights
+
+End-to-End Telemetry Pipelines: Integrated multi-source security logs into a centralized workspace, structuring data for high-speed querying and correlation.
+
+
+
+
+Custom Threat Detection: Authored scheduled KQL analytics rules to surface anomalies, detect behavioral patterns, and map threats directly to the MITRE ATT&CK framework.
+
+
+High-Context Incident Triage: Consolidated fragmented alerts into prioritized incidents, streamlining root-cause analysis and attacker path visualization.
+
+
+
+
+
+
+
 
 Key Takeaways
 
