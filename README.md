@@ -202,11 +202,17 @@ MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
 kql
 NTANetAnalytics
 | where TimeGenerated > ago(1h)
+
 | where SubType == "FlowLog"
+
 | where FlowDirection == "I" // Inbound traffic
+
 | where DestPort in (22, 3389, 5985, 5986)
+
 | summarize FlowCount = sum(AllowedInFlows + DeniedInFlows), Allowed = sum(AllowedInFlows), Denied = sum(DeniedInFlows) by SrcIp, DestIp, DestPort, FlowStatus
+
 | where FlowCount > 10
+
 | order by FlowCount desc
 
 
