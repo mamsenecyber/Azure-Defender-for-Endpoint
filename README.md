@@ -143,6 +143,7 @@ Controlling Rule Priority & Default-Deny: Since Azure processes rules from lowes
 In this hands-on lab, I built an end-to-end cloud security monitoring pipeline in Microsoft Azure that streams Windows security event logs from a local home lab virtual machine into the cloud for centralized analysis and threat detection.
 
 
+
 *** Architecture Overview
 
 
@@ -157,7 +158,9 @@ Azure Storage Account: Provides cost-effective, long-term log retention and back
 
 Log Analytics Workspace:
 
+
 Effective threat hunting starts with a single source of truth. In this lab, I deployed an Azure Log Analytics Workspace inside workshoplab1 to serve as the central ingestion engine—where incoming event data is aggregated, indexed, and prepared for analysis.
+
 
 <img width="1293" height="372" alt="image (5)" src="https://github.com/user-attachments/assets/36cecb28-d7e2-4119-b5ae-19b8b489249f" />
 
@@ -173,6 +176,8 @@ Layered directly on top of an Azure Log Analytics Workspace, Microsoft Sentinel 
 <img width="1562" height="680" alt="Screenshot 2026-11-30 033737" src="https://github.com/user-attachments/assets/b1de4e14-cecc-4ada-9941-698dd9be9442" />
 
 
+
+
 ***Deploying the Windows Security Events Solution
 
 To establish host visibility, I deployed the Windows Security Events solution from the Content Hub, configuring the Azure Monitor Agent (AMA) connector to stream security logs into the workspace and staging 75 pre-built detection assets (including 22 analytics rule 
@@ -180,9 +185,12 @@ To establish host visibility, I deployed the Windows Security Events solution fr
 templates) for active monitoring.
 
 
+
 <img width="1513" height="830" alt="SEC EV" src="https://github.com/user-attachments/assets/55a87420-7cc3-4874-9487-cf890557a4d6" />
 
  
+
+
 
 Architecture & Detection Highlights
 
