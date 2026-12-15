@@ -267,7 +267,7 @@ NTANetAnalytics
 
 
 2. RDP Brute-Force / Failed Logon Spike
-3. 
+   
 This scheduled rule watches Windows Security logs on windowlabserver for repeated failed logins (Event ID 4625) over a one-hour window and automatically opens a Sentinel incident when detected.
 
 Data Table: SecurityEvent
@@ -278,7 +278,7 @@ MITRE ATT&CK: Credential Access (T1110 - Brute Force)
 kql
 SecurityEvent
 | where EventID == 4625
-| where TimeGenerated > ago(1h)
+| where TimeGenerated > ago(5hrs)
 | summarize failure_count = count() by IpAddress, Activity, Computer
 Use code with caution.
 
@@ -289,7 +289,7 @@ Rule Name: Groupforce Attempts
 
 Severity: Medium
 
-Schedule & Lookback: Runs every 5 hours over a 1-hour lookback window
+Schedule & Lookback: Runs every 5 hours over a 5-hour lookback window
 
 Incident Creation: Enabled (triggers automatically when results exceed 0)
 
