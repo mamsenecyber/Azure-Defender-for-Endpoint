@@ -289,7 +289,7 @@ Rule Name: Groupforce Attempts
 
 Severity: Medium
 
-Schedule & Lookback: Runs every 1 hour over a 1-hour lookback window
+Schedule & Lookback: Runs every 5 hours over a 1-hour lookback window
 
 Incident Creation: Enabled (triggers automatically when results exceed 0)
 
