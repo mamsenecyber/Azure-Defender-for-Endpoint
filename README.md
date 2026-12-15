@@ -284,7 +284,6 @@ SecurityEvent
 
 
 
-
 Key Takeaways
 
 Setting up this environment gave me practical experience in SIEM engineering and hybrid cloud log ingestion. Connecting an on-premises Windows host to Azure demonstrated how raw endpoint events are collected, indexed, and turned into actionable security monitoring.
