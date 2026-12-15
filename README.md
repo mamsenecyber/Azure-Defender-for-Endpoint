@@ -211,18 +211,23 @@ Before creating any alerts, I checked windowlabserver using PowerShell to make s
 
 
 
-Architecture & Detection Highlights
+
+
 
 Architecture & Detection Highlights
+
+
 Once the Windows logs were flowing into Log Analytics, I set up two KQL detections mapped to the MITRE ATT&CK framework to catch network scans and failed login spikes.
+
 
 1. Suspicious Inbound Traffic on High-Risk Ports
    
+   
 This query checks Azure Network Watcher flow logs for inbound traffic hitting common remote management ports (like RDP 3389 and SSH 22) from external IPs.
 
-Data Table: NTANetAnalytics
+* Data Table: NTANetAnalytics
 
-MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
+* MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
 
 
 
@@ -248,6 +253,7 @@ NTANetAnalytics
 
 
 
+
 <img width="1309" height="685" alt="query" src="https://github.com/user-attachments/assets/14ba0b5c-9e6f-4238-8b21-c50af963c9f8" />
 
 
@@ -257,9 +263,13 @@ NTANetAnalytics
 
 
 2. RDP Brute-Force / Failed Logon Spike
+3. 
 This scheduled rule watches Windows Security logs on windowlabserver for repeated failed logins (Event ID 4625) over a one-hour window and automatically opens a Sentinel incident when detected.
+
 Data Table: SecurityEvent
+
 MITRE ATT&CK: Credential Access (T1110 - Brute Force)
+
 
 kql
 SecurityEvent
