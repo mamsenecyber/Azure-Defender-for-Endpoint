@@ -152,14 +152,17 @@ In this hands-on lab, I built an end-to-end cloud security monitoring pipeline i
 The pipeline captures local telemetry from a Home Lab Windows VM and routes it through three core Azure services:
 
 
-Azure Storage Account: Provides cost-effective, long-term log retention and backup.
+1. Azure Storage Account:
+
+Provides cost-effective, long-term log retention and backup for raw event data.
 
 <img width="975" height="394" alt="STORAGE" src="https://github.com/user-attachments/assets/b0ccd314-5352-47b6-ba80-29216f58296b" />
 
-Log Analytics Workspace:
 
+2. Log Analytics Workspace:
 
-Effective threat hunting starts with a single source of truth. In this lab, I deployed an Azure Log Analytics Workspace inside workshoplab1 to serve as the central ingestion engine—where incoming event data is aggregated, indexed, and prepared for analysis.
+Serves as the central ingestion engine where incoming security logs are aggregated, indexed, and prepared for KQL analysis.
+
 
 
 <img width="1293" height="372" alt="image (5)" src="https://github.com/user-attachments/assets/36cecb28-d7e2-4119-b5ae-19b8b489249f" />
@@ -168,10 +171,11 @@ Effective threat hunting starts with a single source of truth. In this lab, I de
 <img width="1355" height="547" alt="monitor Log" src="https://github.com/user-attachments/assets/f185e101-9bda-4319-bcab-e6dabe9d5735" />
 
 
-Microsoft Sentinel – 
+3. Microsoft Sentinel 
 
 
-Layered directly on top of an Azure Log Analytics Workspace, Microsoft Sentinel serves as the SIEM and SOAR core for this lab—turning raw endpoint telemetry into automated threat detection and rapid incident response.
+Layered directly on top of an Azure Log Analytics Workspace, Microsoft Sentinel serves as the SIEM and SOAR core, running scheduled KQL analytics rules to detect threats and automate incident response.
+
 
 <img width="1562" height="680" alt="Screenshot 2026-11-30 033737" src="https://github.com/user-attachments/assets/b1de4e14-cecc-4ada-9941-698dd9be9442" />
 
@@ -192,22 +196,36 @@ templates) for active monitoring.
 
 
 
+
+Endpoint Sensor Verification
+
+
+Before creating any alerts, I checked windowlabserver using PowerShell to make sure Microsoft Defender was running and connected to my tenant:
+
+** Sense Service: Running
+
+** OnboardingState: 1 (Enrolled)
+
+
+<img width="1352" height="755" alt="05-mde-onboarding" src="https://github.com/user-attachments/assets/2448484d-8fe4-428e-9ba3-6a7fb810ab66" />
+
+
+
 Architecture & Detection Highlights
 
-Centralized Telemetry: Ingested and structured Windows security logs in Log Analytics for high-speed KQL querying.
+Architecture & Detection Highlights
+Once the Windows logs were flowing into Log Analytics, I set up two KQL detections mapped to the MITRE ATT&CK framework to catch network scans and failed login spikes.
 
-
-Threat Detection: Configured scheduled analytics rules mapped to the MITRE ATT&CK framework to surface anomalies like RDP Nesting and Security Event log cleared.
-
-
-*** Suspicious Inbound Traffic on High-Risk Ports
-
- 
-Uses Network Watcher Traffic Analytics to spot denied or allowed inbound connections hitting commonly abused management ports (RDP 3389, SSH 22) from external IPs.
+1. Suspicious Inbound Traffic on High-Risk Ports
+   
+This query checks Azure Network Watcher flow logs for inbound traffic hitting common remote management ports (like RDP 3389 and SSH 22) from external IPs.
 
 Data Table: NTANetAnalytics
 
 MITRE ATT&CK: Initial Access / Lateral Movement (T1133, T1021)
+
+
+
 
 
 kql
@@ -238,55 +256,49 @@ NTANetAnalytics
 
 
 
-
-
-
-
-
-
-
-
-
-
-1. RDP Brute-Force / Failed Logon Spike
-
-
-   
-Detects repeated failed logon attempts (Event ID 4625) targeting a VM over a short window, signaling potential password spraying or brute-force activity.
-
-
+2. RDP Brute-Force / Failed Logon Spike
+This scheduled rule watches Windows Security logs on windowlabserver for repeated failed logins (Event ID 4625) over a one-hour window and automatically opens a Sentinel incident when detected.
 Data Table: SecurityEvent
-
 MITRE ATT&CK: Credential Access (T1110 - Brute Force)
 
-
-
 kql
-
 SecurityEvent
-
-| where TimeGenerated > ago(1h)
-
 | where EventID == 4625
-
-| where LogonType in (3, 10) // Network or RemoteInteractive (RDP)
-
-| summarize FailedAttempts = count(), TargetAccounts = make_set(TargetUserName) by IpAddress, Computer, bin(TimeGenerated, 15m)
-
-| where FailedAttempts >= 5
-
-| project TimeGenerated, Computer, IpAddress, FailedAttempts, TargetAccounts
+| where TimeGenerated > ago(1h)
+| summarize failure_count = count() by IpAddress, Activity, Computer
+Use code with caution.
 
 
+Rule Configuration:
+
+Rule Name: Groupforce Attempts
+
+Severity: Medium
+
+Schedule & Lookback: Runs every 1 hour over a 1-hour lookback window
+
+Incident Creation: Enabled (triggers automatically when results exceed 0)
+
+
+<img width="1358" height="789" alt="rule" src="https://github.com/user-attachments/assets/29733eb0-cfa9-45a6-8d1d-ff18c15d8be3" />
 
 
 
 
 
 
-Key Takeaways
 
-Setting up this environment gave me practical experience in SIEM engineering and hybrid cloud log ingestion. Connecting an on-premises Windows host to Azure demonstrated how raw endpoint events are collected, indexed, and turned into actionable security monitoring.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
