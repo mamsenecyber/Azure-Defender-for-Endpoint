@@ -197,6 +197,7 @@ templates) for active monitoring.
 
 
 
+
 Endpoint Sensor Verification
 
 
@@ -208,6 +209,9 @@ Before creating any alerts, I checked windowlabserver using PowerShell to make s
 
 
 <img width="1352" height="755" alt="05-mde-onboarding" src="https://github.com/user-attachments/assets/2448484d-8fe4-428e-9ba3-6a7fb810ab66" />
+
+
+
 
 
 
