@@ -299,6 +299,30 @@ Incident Creation: Enabled (triggers automatically when results exceed 0)
 
 
 
+*** Fileless PowerShell Attack Investigation
+
+This lab simulated a fileless PowerShell attack that used Base64 and XOR encoding to hide in memory and bypass basic antivirus scans.
+
+Defender for Endpoint caught it through behavioral monitoring—flagging the suspicious PowerShell launch, decoding the hidden script, and triggering an immediate alert.
+
+
+**Investigation Steps
+
+
+* Action:  I opened the alert in the MDE dashboard and reviewed the process tree to see what other programs or files the script tried to launch.
+* 
+Tools I used: Defender Security Center for alert triage and Advanced Hunting (KQL) to check logs for suspicious network activity.
+
+* What stood out: Long strings of scrambled text in the PowerShell logs.
+
+PowerShell attempting to connect to the outside internet.
+
+Unscrambled code pointing to suspicious external IP addresses.
+
+
+<img width="752" height="341" alt="na" src="https://github.com/user-attachments/assets/1073b3e9-5134-493e-9acd-6bb6a81d8216" />
+
+
 
 
 
