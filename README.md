@@ -321,7 +321,8 @@ Unscrambled code pointing to suspicious external IP addresses.
 
 
 
-<img width="1436" height="807" alt="advance hunting" src="https://github.com/user-attachments/assets/18040a16-657d-44b6-aa75-f08253e03446" />
+<img width="569" height="254" alt="advance hunting2 png1" src="https://github.com/user-attachments/assets/b52c2d3f-da4b-4743-ad7f-1b907f848de1" />
+
 
 
 
@@ -336,6 +337,19 @@ Unscrambled code pointing to suspicious external IP addresses.
 
 
 
+Microsoft Defender for Endpoint flagged unusual process activity on the Windows Server with a Medium-severity alert.
+
+I inspected the alert and walked through the process tree to verify how the script ran and why it triggered detection:
+
+Scope: Alert severity, targeted host, and active user session
+
+Execution Chain: Which program started what during the attack
+
+Behavior: Anomalous activity tied to the simulated script
+
+
+
+<img width="622" height="315" alt="med" src="https://github.com/user-attachments/assets/34c63eed-1c41-4156-a503-7b7a8767a169" />
 
 
 
