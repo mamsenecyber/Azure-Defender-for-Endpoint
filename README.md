@@ -310,7 +310,7 @@ Defender for Endpoint caught it through behavioral monitoring—flagging the sus
 
 
 * Action:  I opened the alert in the MDE dashboard and reviewed the process tree to see what other programs or files the script tried to launch.
-* 
+  
 Tools I used: Defender Security Center for alert triage and Advanced Hunting (KQL) to check logs for suspicious network activity.
 
 * What stood out: Long strings of scrambled text in the PowerShell logs.
@@ -318,6 +318,13 @@ Tools I used: Defender Security Center for alert triage and Advanced Hunting (KQ
 PowerShell attempting to connect to the outside internet.
 
 Unscrambled code pointing to suspicious external IP addresses.
+
+
+
+<img width="1436" height="807" alt="advance hunting" src="https://github.com/user-attachments/assets/99422238-d883-414c-b5de-2f1f0309535f" />
+
+
+
 
 
 <img width="752" height="341" alt="na" src="https://github.com/user-attachments/assets/1073b3e9-5134-493e-9acd-6bb6a81d8216" />
