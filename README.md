@@ -321,6 +321,9 @@ Unscrambled code pointing to suspicious external IP addresses.
 
 
 
+
+
+
 <img width="569" height="254" alt="advance hunting2 png1" src="https://github.com/user-attachments/assets/b52c2d3f-da4b-4743-ad7f-1b907f848de1" />
 
 
@@ -329,7 +332,13 @@ Unscrambled code pointing to suspicious external IP addresses.
 
 
 
+
+
+
+
 <img width="752" height="341" alt="na" src="https://github.com/user-attachments/assets/1073b3e9-5134-493e-9acd-6bb6a81d8216" />
+
+
 
 
 
